@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boostbook privacy policy</title>
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <img src="img/icon.png" alt="">
+  <div>
+    <h1>Privacy policy</h1>
+    <p class="tagline">Boostbook · December 2026</p>
+  </div>
+</header>
+
+<h2>The short version</h2>
+<p>Boostbook has no account, no analytics, no advertising and no tracking. Everything it records stays on your iPhone, with one exception you choose: if you submit a run to <strong>Hoonbook</strong>, the performance timer's leaderboard, that run goes to our server so it can be shown on the board. Apart from that, Boostbook sends nothing to us unless you email us yourself. The only thing it sends to anyone else is a car's VIN, to the US NHTSA, and only when you ask it to look the VIN up online.</p>
+
+<h2>What stays on your iPhone</h2>
+<p>Boostbook saves these on your iPhone, in the app's own folder:</p>
+<ul>
+  <li>each car's VIN, the name you give it, and when it was last connected;</li>
+  <li>each car's service records, any receipt photos you add to them, and their dated backups;</li>
+  <li>drives you record: where the car went (GPS), the iPhone's motion and barometer readings, and the car's values, with the car's model but not its VIN;</li>
+  <li>performance timer runs, and your Hoonbook handle if you choose one;</li>
+  <li>your connection settings.</li>
+</ul>
+<p>They're included in your iPhone's backups like any other app data. Deleting the app deletes them.</p>
+
+<h2>Your car</h2>
+<p>Boostbook talks to your car only through the adapter you choose: an ENET cable, or a Wi-Fi ENET adapter on its own local network. That's why it asks for Local Network access. Talking to the car, including the live gauges, doesn't use the internet. The gauges' readings are stored only if you tap <strong>Record</strong>: then as a file on your iPhone, in Boostbook's Recordings folder, until you delete it.</p>
+
+<h2>Location and motion</h2>
+<p>Boostbook asks for your location and motion to record drives and to time runs with the performance timer, and uses them only while it's doing one of those: from Record to Stop, including with the screen locked, when iOS shows that an app is using your location. A drive is saved on your iPhone and nowhere else. A timed run stays on your iPhone too, unless you submit it to Hoonbook (below). Drive Replay, in the web app, reads a drive you share to your computer in your browser; it doesn't upload it. The map it draws loads its imagery and terrain from Esri, Amazon Web Services, OpenStreetMap and OpenTopoMap, and in Australia from the New South Wales, Queensland and Tasmanian governments' aerial photos. Those servers see which part of the map you're looking at, as any online map's servers do. Your drive itself isn't sent to them.</p>
+
+<h2>Camera</h2>
+<p>Boostbook uses the camera only when you open a scanner or take a photo: to scan the QR codes the web app shows when you move a car's service history from your computer to your iPhone, and to photograph a receipt for a car's service history. The photos stay on your iPhone with that car's records.</p>
+
+<h2>Hoonbook</h2>
+<p>Hoonbook is off until you turn it on. A run is sent only when you choose a handle and a car and tap <strong>Submit</strong>. It goes to Boostbook's own server at boostbook.com.au and to no one else. Each submitted run carries:</p>
+<ul>
+  <li>your handle, which is the only part of you the board shows;</li>
+  <li>a random delete token and a signing key made by this install of the app, so the server can check the run and let you remove it later (the server keeps only a scrambled form of the token);</li>
+  <li>the car's VIN, so a run can't be passed off as another car's (the server keeps only a scrambled form of it and never shows it), and the car's make, model and chassis;</li>
+  <li>the run: its kind and result, its times and speeds and how accurate they were, the path as distances from the start line (never as map coordinates), and the GPS fix;</li>
+  <li>the name of the track, when the run started at a known one;</li>
+  <li>the car's speed, RPM, boost, gear, throttle, pedal and temperatures over the run;</li>
+  <li>the run's date, the app's version, and the logger's firmware version when a logger timed it.</li>
+</ul>
+<p>The board shows your handle, the car and the run to anyone who visits it. We use what you submit only to run the board: we don't sell it, share it or use it for advertising.</p>
+<p>Submitted runs stay on the board until you remove them. <strong>Delete my runs</strong>, on the app's Hoonbook screen, deletes every run this install has submitted, from the server as well as the board. If you delete the app first, its delete token goes with it; email us and we'll remove your runs by handle.</p>
+<p>Like any web server, ours sees the internet address your iPhone connects from. We use it for a few minutes to stop anyone flooding the board, and we don't store it with your runs.</p>
+
+<h2>Sharing</h2>
+<p>Apart from Hoonbook, data leaves Boostbook only when you export or share a file yourself, through the iOS share sheet, to wherever you choose.</p>
+
+<h2>Sensor scans and feedback</h2>
+<p>If you tap <strong>Scan the Car's Sensors</strong> on the Gauges tab, Boostbook asks your car's control units which values they have and makes a report: the car's model, engine and build date from its vehicle order, which control units answered and their versions, and the raw values they returned. It doesn't include the VIN. The report goes nowhere unless you tap <strong>Email the Report</strong> and send the email yourself, from your own mail app, to apps@boostbook.com.au. Feedback and traces you send from the app go the same way: from your own mail app, only when you send them. We use them only to fix problems and add support for your car.</p>
+
+<h2>Looking up a VIN online</h2>
+<p>If you tap <strong>Look up online</strong> on a car's details, Boostbook sends that car's VIN to the US National Highway Traffic Safety Administration's public VIN decoder (vpic.nhtsa.dot.gov) and shows what it returns. Nothing else is sent, and it only happens when you tap the button. NHTSA's own privacy policy covers what it does with requests.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy, or to have your Hoonbook runs removed: <a href="mailto:apps@boostbook.com.au">apps@boostbook.com.au</a>.</p>
+
+<footer><p><a href="index.html">Boostbook user guide and support</a></p></footer>
+</main>
+</body>
+</html>

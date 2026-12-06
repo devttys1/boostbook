@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boostbook: user guide and support</title>
+<meta name="description" content="Boostbook shows live boost, temperatures and xDrive torque from your BMW, diesel, petrol or hybrid, keeps its service history and writes it to the head unit over ENET.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <img src="img/icon.png" alt="">
+  <div>
+    <h1>Boostbook</h1>
+    <p class="tagline">Live gauges and the service book for your BMW, on your iPhone.</p>
+  </div>
+</header>
+
+<nav>
+  <a href="#news">What's new</a>
+  <a href="#start">Getting started</a>
+  <a href="#tabs">The tabs</a>
+  <a href="#data">Your data</a>
+  <a href="#trouble">Troubleshooting</a>
+  <a href="#support">Support</a>
+  <a href="privacy.html">Privacy</a>
+</nav>
+
+<div class="shots">
+  <img src="img/gauges.png" alt="Live gauges: boost, RPM, torque and temperatures">
+  <img src="img/history.png" alt="A car's service history">
+  <img src="img/write.png" alt="Writing to the car after the VIN check">
+  <img src="img/car.png" alt="The car and the garage">
+  <img src="img/backups.png" alt="Backups, newest first">
+  <img src="img/cbs.png" alt="Service due items">
+  <img src="img/editor.png" alt="Editing a record">
+</div>
+
+<p>Boostbook turns your iPhone into a gauge pod for your BMW: boost against its target, oil, coolant and exhaust temperatures, g-forces, and with xDrive how much torque the front or rear axle is taking, live from the car's control units. It works with diesel and petrol engines, and shows a plug-in hybrid's battery and electric motor. It also keeps each car's service history and writes it to the head unit, so every service shows up on the car's own Service History screen, and it reads and resets the service-due (CBS) items the instrument cluster shows.</p>
+
+<h2 id="news">What's new</h2>
+<div class="card">
+<h3>Drive replay 1.5: gauges over your video (23 November 2026)</h3>
+<p>The free desktop app for Mac, Windows and Linux has a new <strong>Video overlay</strong> page: open a video of a drive (from a GoPro or a phone) and the drive's <code>.bblog.gz</code>, and its speed, RPM, boost, g-forces, track map and lap timer go over the video, then <strong>Export MP4</strong> saves it. Drive replay and Video overlay also open the Boostbook Logger's <code>.BLR</code> session files straight from its USB drive, and a new <strong>.bblog</strong> button saves any drive as a drive log. More, with pictures, on <a href="https://boostbook.com.au/news">boostbook.com.au/news</a>. Download it free from <a href="https://github.com/devttys1/boostbook-for-desktop/releases/latest">GitHub</a>.</p>
+</div>
+
+<h2 id="start">Getting started</h2>
+<div class="card">
+<h3>What you need</h3>
+<p>A BMW F, G or I-series car, and an <strong>ENET cable</strong> with a USB-C or Lightning Ethernet adapter for the iPhone, a <strong>Wi-Fi ENET adapter</strong>, or the <strong>Boostbook Logger</strong>. Writing service history needs an NBT Evo head unit. Boostbook was developed and tested on an F48 X1 xDrive with the B47 diesel and NBT Evo; the values for other engines come from BMW's diagnostic data and haven't been tested on those cars yet.</p>
+<p>Boostbook is free, with no account, no subscription and no in-app purchases. The first time you open it, a short welcome asks how you connect. This guide is in the app too: tap <kbd>?</kbd> on the Car tab.</p>
+<h3>ENET cable or Wi-Fi ENET</h3>
+<p>The fastest way in: an Ethernet adapter on the iPhone and the ENET cable in the car's OBD port, or a Wi-Fi ENET adapter's network. Choose ENET in Settings &gt; Connection, then tap Find car on the Car tab. It works alongside CarPlay: wireless with the cable, wired with Wi-Fi.</p>
+<p class="where">In the app: Settings &gt; Connection</p>
+<h3>Add a logger</h3>
+<p>The Boostbook Logger stays in the car's OBD port and talks to the iPhone over Bluetooth. Within 3 minutes of plugging it in, tap Add logger and scan the QR code on its label. For a second phone, tap Add another phone under the logger on a paired one.</p>
+<p class="where">In the app: Add logger, on the Car tab</p>
+<h3>Wake it</h3>
+<p>The logger sleeps with the car: open a door or switch the ignition on, then tap Connect. To read the car with the ignition off, such as CBS in the driveway, tap Keep awake under the logger on the Car tab. It stays on for 30 minutes, unless the battery runs low.</p>
+<p class="where">In the app: the Car tab</p>
+<h3>Drives from the logger</h3>
+<p>The logger records every drive by itself. While the gauges show the car through it, its new drives come to the iPhone, each one a drive to replay. Drives &gt; On the logger lists them all, to download one by hand.</p>
+<p class="where">In the app: Drives</p>
+<h3>USB</h3>
+<p>Plugged into the iPhone with a USB-C cable, the logger shows in Files as a drive called LOGGER. In Drives, tap Import .BLR files and open the LOGGER drive to bring in every drive the iPhone hasn't got. With Settings &gt; Logger &gt; Lock logs on USB on, open Boostbook near the logger first.</p>
+<p class="where">In the app: Drives</p>
+<h3>Your cars</h3>
+<p>When the app connects, it reads the VIN: a new car joins the garage with its own service history, and a known one is selected. Tap a car's ⓘ for its model, build date, paint and options.</p>
+<p class="where">In the app: the Car tab</p>
+<h3>Demo car</h3>
+<p>Try everything without a car: a pretend gateway, head unit, instrument cluster and engine run inside the app. Tap Try the demo car in Settings &gt; Connection; End demo goes back to your car.</p>
+<p class="where">In the app: Settings &gt; Connection</p>
+</div>
+
+<h2 id="tabs">The tabs</h2>
+<div class="card">
+<p>The app has four tabs: <strong>Gauges</strong>, <strong>Drives</strong>, <strong>Service</strong> (Due, Faults and History) and <strong>Car</strong>.</p>
+<h3>Gauges</h3>
+<p>Live values from the engine, the chassis and a hybrid's battery, for the gauges your car has; any it doesn't answer stay grey. Tap the sliders to choose and order them, double-tap one to see what it shows, and turn the iPhone sideways for full screen. Record saves the readings as a drive, with a graph.</p>
+<p class="where">In the app: Gauges</p>
+<h3>Drives</h3>
+<p>Each drive replays the car on a 3D map: its tilt, xDrive and wheels, lap times and charts. The logger records drives by itself; without one, put the iPhone in its mount, tap Set Level, then Record. Share a drive to open it in the web app's Drive Replay.</p>
+<p class="where">In the app: Drives</p>
+<h3>Widgets</h3>
+<p>Add Boostbook's widgets to the Home Screen, the Lock Screen or CarPlay. Next service shows what's due soonest, Fuel economy your drives and the tank, Tyres &amp; fuel and Temperatures the car's last reading. Each shows only what your car reports, and updates after each read or drive.</p>
+<p class="where">In the app: Service &gt; Due</p>
+<h3>Service: Due</h3>
+<p>Reads the Condition Based Service items the instrument cluster shows: how much is left of each, and the km and date due. Reset sets one back to 100% after the service. Tap ⓘ for the details.</p>
+<p class="where">In the app: Service &gt; Due</p>
+<h3>Service: Faults</h3>
+<p>Reads the fault memory of every control unit, with the ignition on: each code, its unit, and whether it's present now. Every read is kept, to see what's new and share it for a mechanic. Clear erases faults but doesn't fix their cause, and clearing the engine resets its emissions readiness.</p>
+<p class="where">In the app: Service &gt; Faults</p>
+<h3>Service: History</h3>
+<p>The selected car's service records: tap Add record, or a record to edit it. Drag a record to move it, or swipe it to remove it. Sort by mileage is in the ⋯ menu.</p>
+<p class="where">In the app: Service &gt; History</p>
+<h3>Service: Fuel</h3>
+<p>Each drive that read the car's fuel use, with its litres per 100 km, the last 30 days' average and a chart over time. The drive being recorded is at the top. With more than one car, Car picks whose drives show.</p>
+<p class="where">In the app: Service &gt; Fuel</p>
+<h3>Write to car</h3>
+<p>Writes the records to the head unit, so they show in iDrive under Service history. Replace erases the head unit's history first, for good, so back it up before. The app reads the VIN first and stops if it isn't the selected car.</p>
+<p class="where">In the app: Service &gt; History</p>
+<h3>Probe</h3>
+<p>Read-only tools for the curious: routine results, a data-identifier scan of any control unit, and the frame log. Turn on Settings &gt; Support &gt; Developer settings, then Settings &gt; Developer &gt; Advanced tools. Read / Probe is then on the Car tab.</p>
+<p class="where">In the app: Settings &gt; Support</p>
+<h3>Car</h3>
+<p>The selected car, the garage, the connection and the logger's status. If connecting fails, it says what happened and offers one thing to do. The pill at the top of every tab shows whether the car answers.</p>
+<p class="where">In the app: the Car tab</p>
+<h3>Settings</h3>
+<p>Every setting is in Settings, the gear at the top of the Car tab: the connection, the logger, drives, gauges, CarPlay, Hoonbook and the appearance. Each one is two taps from the Car tab.</p>
+<p class="where">In the app: Settings</p>
+<p>Use the gauges with the car parked, or let a passenger read them. Don't look at or touch your iPhone while you drive: set it recording before you set off.</p>
+</div>
+
+<h2 id="data">Your data</h2>
+<div class="card">
+<p>Each car's history is saved on the iPhone under its VIN, and nothing leaves your iPhone unless you export or share it.</p>
+<h3>Backups</h3>
+<p>Every change, import and write saves a dated copy of the car's history. Open them from the History ⋯ menu to look back or restore one. They're also in Files, under On My iPhone &gt; Boostbook &gt; Cars.</p>
+<p class="where">In the app: Service &gt; History</p>
+<h3>Import and export</h3>
+<p>Export a car's history as .json or .tst, or every car in one file, from the History ⋯ menu. A file with a VIN goes to that car, adding it if needed; one without goes to the selected car. The current history is backed up first.</p>
+<p class="where">In the app: Service &gt; History</p>
+<h3>From the web app by QR code</h3>
+<p>Make a history in Boostbook for Desktop (free for Mac, Windows and Linux) and click Show QR code. Choose Import from QR code in the History ⋯ menu, or the Car tab's garage, and point the camera at it. A long history takes a few codes.</p>
+<p class="where">In the app: Service &gt; History</p>
+</div>
+
+<h2 id="trouble">Troubleshooting</h2>
+<div class="card">
+<h3>"No vehicle replied"</h3>
+<ul>
+  <li>Check that the ignition is on, and that the adapter shows under Settings &gt; Ethernet.</li>
+  <li>Check <strong>Settings &gt; Connection</strong> (the gear at the top of the Car tab): <strong>How you connect</strong> is ENET, and <strong>ENET over</strong> is the cable or the Wi-Fi ENET adapter, whichever you use.</li>
+  <li>Check that Local Network is on for Boostbook in Settings &gt; Privacy &amp; Security &gt; Local Network.</li>
+  <li>The search can take up to about 20 seconds. If it still fails, type the gateway's address in <strong>Settings &gt; Connection &gt; IP address</strong> and tap Connect on the Car tab.</li>
+</ul>
+<h3>"Couldn't read the VIN; nothing was written"</h3>
+<p>The head unit didn't answer the VIN request. Check the connection with Connect on the Car tab, and wait until the head unit has finished starting up.</p>
+<h3>"This history is for … ; nothing was written"</h3>
+<p>The car on the cable isn't the selected car. The new car has been added to the garage: select the right car on the Car tab and try again.</p>
+<h3>The logger doesn't connect</h3>
+<p>The logger sleeps with the car: open a door or switch the ignition on, then tap Connect on the Car tab. Check that Bluetooth is on for Boostbook in Settings &gt; Privacy &amp; Security &gt; Bluetooth.</p>
+<h3>The history doesn't show in the car</h3>
+<p>Leave <strong>Restart head unit afterwards</strong> on, or restart the head unit yourself.</p>
+</div>
+
+<div class="note">
+<p><strong>Take care.</strong> Writing service history and resetting service items changes your car's control units. Check what you're writing first, and keep the ignition on and the battery charged while you work.</p>
+</div>
+
+<h2 id="support">Support</h2>
+<div class="card">
+<h3>Getting help</h3>
+<p>Tap Send feedback at the top of Settings, or Send a trace in the Connection sheet the pill opens. Share trace mails apps@boostbook.com.au every request to the car and its answer, and Send the last drive sends your newest drive. In a TestFlight build, take a screenshot and tap Share Beta Feedback too.</p>
+<p class="where">In the app: Settings &gt; Send feedback</p>
+</div>
+<p>Questions, problems or a car that doesn't work? Email <a href="mailto:apps@boostbook.com.au">apps@boostbook.com.au</a>. Please include your car's model and year, the head unit, and what the app showed.</p>
+
+<footer>
+  <p><a href="privacy.html">Privacy policy</a></p>
+  <p>Boostbook is an independent app. It is not affiliated with, endorsed by or sponsored by BMW AG. BMW and xDrive are trademarks of BMW AG.</p>
+</footer>
+</main>
+</body>
+</html>
