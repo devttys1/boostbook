@@ -18,7 +18,7 @@
 </header>
 
 <h2>The short version</h2>
-<p>Boostbook has no account, no analytics, no advertising and no tracking. Everything it records stays on your iPhone, with one exception you choose: if you submit a run to <strong>Hoonbook</strong>, the performance timer's leaderboard, that run goes to our server so it can be shown on the board. Apart from that, Boostbook sends nothing to us unless you email us yourself. The only thing it sends to anyone else is a car's VIN, to the US NHTSA, and only when you ask it to look the VIN up online.</p>
+<p>Boostbook has no account, no analytics, no advertising and no tracking. Everything it records stays on your iPhone, except what you choose to send: if you submit a run or a lap to <strong>Hoonbook</strong>, the performance timer's leaderboard, it goes to our server so it can be shown on the board, and if you report a run on the board or block a handle, the report goes to us. If you say yes to iCloud Drive, your drives and garage are copied to your own iCloud account. Apart from that, Boostbook sends nothing to us unless you email or share something with us yourself. It sends two things to others, only when you ask: a car's VIN to the US NHTSA when you look the VIN up online, and a drive's start and end place, rounded to about 1 km, with the hour, to Open-Meteo when you ask for a drive's weather.</p>
 
 <h2>What stays on your iPhone</h2>
 <p>Boostbook saves these on your iPhone, in the app's own folder:</p>
@@ -26,6 +26,7 @@
   <li>each car's VIN, the name you give it, and when it was last connected;</li>
   <li>each car's service records, any receipt photos you add to them, and their dated backups;</li>
   <li>drives you record: where the car went (GPS), the iPhone's motion and barometer readings, and the car's values, with the car's model but not its VIN;</li>
+  <li>a trace of what the app asked the car and what it answered, if the trace is on (below);</li>
   <li>performance timer runs, and your Hoonbook handle if you choose one;</li>
   <li>your connection settings.</li>
 </ul>
@@ -35,13 +36,22 @@
 <p>Boostbook talks to your car only through the adapter you choose: an ENET cable, or a Wi-Fi ENET adapter on its own local network. That's why it asks for Local Network access. Talking to the car, including the live gauges, doesn't use the internet. The gauges' readings are stored only if you tap <strong>Record</strong>: then as a file on your iPhone, in Boostbook's Recordings folder, until you delete it.</p>
 
 <h2>Location and motion</h2>
-<p>Boostbook asks for your location and motion to record drives and to time runs with the performance timer, and uses them only while it's doing one of those: from Record to Stop, including with the screen locked, when iOS shows that an app is using your location. A drive is saved on your iPhone and nowhere else. A timed run stays on your iPhone too, unless you submit it to Hoonbook (below). Drive Replay, in the web app, reads a drive you share to your computer in your browser; it doesn't upload it. The map it draws loads its imagery and terrain from Esri, Amazon Web Services, OpenStreetMap and OpenTopoMap, and in Australia from the New South Wales, Queensland and Tasmanian governments' aerial photos. Those servers see which part of the map you're looking at, as any online map's servers do. Your drive itself isn't sent to them.</p>
+<p>Boostbook asks for your location and motion to record drives and to time runs with the performance timer, and uses them only while it's doing one of those: from Record to Stop, including with the screen locked, when iOS shows that an app is using your location. A drive is saved on your iPhone and nowhere else. A timed run stays on your iPhone too, unless you submit it to Hoonbook (below). With a Boostbook Logger (not on sale yet, and not used by the App Store version), the iPhone can also record its own location and motion while the Logger records a drive, with the screen locked too, and puts them in that drive on your iPhone. That is on by default only in test versions of the app; Boostbook asks about it when you first set it up, and Settings changes it. Drive Replay, in the web app, reads a drive you share to your computer in your browser; it doesn't upload it. The map it draws loads its imagery and terrain from Esri, Amazon Web Services, OpenStreetMap and OpenTopoMap, and in Australia from the New South Wales, Queensland and Tasmanian governments' aerial photos. Those servers see which part of the map you're looking at, as any online map's servers do. Your drive itself isn't sent to them.</p>
+
+<h2>Weather on a drive</h2>
+<p>A drive's report can show the weather where and when it started and ended. Only when you tap <strong>Weather</strong> on a drive, Boostbook asks Open-Meteo (open-meteo.com) for those hours at those two places, each rounded to about 1 km. Nothing else goes with the request: no VIN, no name, no drive. Open-Meteo's own terms cover the request. The answer is kept with the drive on your iPhone.</p>
+
+<h2>iCloud Drive</h2>
+<p>Where your version of Boostbook offers it, it can copy each drive (with its route), your cars, their service history and your settings to your own iCloud Drive, so Drive Replay on a computer can open a drive and a new iPhone can restore the rest. It's off until you say yes: Boostbook asks once, when your first drive is saved, and <strong>Settings &gt; Drives &gt; Save to iCloud Drive</strong> changes it. The copies are in your iCloud account, under Apple's terms; we can't see them. Deleting a drive on your iPhone deletes its iCloud copy too.</p>
+
+<h2>Trace</h2>
+<p>To help us fix problems with a car, Boostbook can keep a trace on your iPhone: what it asked the car and what the car answered, with the times, including the car's VIN as the car gives it. It has no positions. It keeps the last 7 days, 64 MB at most. In the App Store version the trace is off until you turn it on: Boostbook asks when you first set it up, and Settings changes it. (Test versions have it on by default.) A trace goes nowhere unless you share it or email it to us yourself.</p>
 
 <h2>Camera</h2>
 <p>Boostbook uses the camera only when you open a scanner or take a photo: to scan the QR codes the web app shows when you move a car's service history from your computer to your iPhone, and to photograph a receipt for a car's service history. The photos stay on your iPhone with that car's records.</p>
 
 <h2>Hoonbook</h2>
-<p>Hoonbook is off until you turn it on. A run is sent only when you choose a handle and a car and tap <strong>Submit</strong>. It goes to Boostbook's own server at boostbook.com.au and to no one else. Each submitted run carries:</p>
+<p>Hoonbook is off until you turn it on and agree to its terms of use. A run is sent only when you choose a handle and a car and tap <strong>Submit</strong>. Runs belong on a drag strip, a track or a closed road: obey the law, and never do a run on a public road. It goes to Boostbook's own server at boostbook.com.au and to no one else. Each submitted run carries:</p>
 <ul>
   <li>your handle, which is the only part of you the board shows;</li>
   <li>a random delete token and a signing key made by this install of the app, so the server can check the run and let you remove it later (the server keeps only a scrambled form of the token);</li>
@@ -51,15 +61,19 @@
   <li>the car's speed, RPM, boost, gear, throttle, pedal and temperatures over the run;</li>
   <li>the run's date, the app's version, and the logger's firmware version when a logger timed it.</li>
 </ul>
+<p>A lap at a track the app knows can go to that track's board the same way, only when you send it: what a run carries, with the lap's time and sector times and its trace from just before the start line to just after the finish, its positions measured from the lap's first point. <strong>Delete my runs</strong> deletes your laps too.</p>
 <p>The board shows your handle, the car and the run to anyone who visits it. We use what you submit only to run the board: we don't sell it, share it or use it for advertising.</p>
 <p>Submitted runs stay on the board until you remove them. <strong>Delete my runs</strong>, on the app's Hoonbook screen, deletes every run this install has submitted, from the server as well as the board. If you delete the app first, its delete token goes with it; email us and we'll remove your runs by handle.</p>
 <p>Like any web server, ours sees the internet address your iPhone connects from. We use it for a few minutes to stop anyone flooding the board, and we don't store it with your runs.</p>
+<h3>Reports and blocks</h3>
+<p>The board is what people post, so you can report any run on it (an offensive handle, a fake or impossible run, unsafe or illegal driving, or something else) and block a handle. Nothing is sent unless you tap <strong>Send report</strong> or <strong>Block</strong>. A report, and a block, sends our server the run it's about, the reason, this install's random delete token (the server keeps only a scrambled form of it, as for your runs) and your handle if you have one. We get an email about each report and keep reports while we look at them and to spot misuse. A blocked handle is also kept on your iPhone, which hides its runs there; <strong>Blocked handles</strong> on the Hoonbook screen undoes it. A run that several people report, or that we take off, is no longer shown. Handles that are offensive, or are a VIN, an email address or a phone number, aren't allowed. To reach us about a run or a handle, email <a href="mailto:apps@boostbook.com.au">apps@boostbook.com.au</a>.</p>
 
 <h2>Sharing</h2>
-<p>Apart from Hoonbook, data leaves Boostbook only when you export or share a file yourself, through the iOS share sheet, to wherever you choose.</p>
+<p>Apart from Hoonbook (your runs and laps, and any report or block you send) and iCloud Drive if you turn it on, data leaves Boostbook only when you export or share a file yourself, through the iOS share sheet, to wherever you choose.</p>
+<p>Our own test builds of the app can also share a drive as a link, for Drive Replay on the Boostbook website, and send a sensor scan to our server. The App Store version doesn't offer either yet. What those send, and how long we keep it (a shared drive 90 days, a scan one year), is in the <a href="https://boostbook.com.au/privacy">Boostbook website's privacy policy</a>.</p>
 
 <h2>Sensor scans and feedback</h2>
-<p>If you tap <strong>Scan the Car's Sensors</strong> on the Gauges tab, Boostbook asks your car's control units which values they have and makes a report: the car's model, engine and build date from its vehicle order, which control units answered and their versions, and the raw values they returned. It doesn't include the VIN. The report goes nowhere unless you tap <strong>Email the Report</strong> and send the email yourself, from your own mail app, to apps@boostbook.com.au. Feedback and traces you send from the app go the same way: from your own mail app, only when you send them. We use them only to fix problems and add support for your car.</p>
+<p>If you tap <strong>Scan the Car's Sensors</strong> on the Gauges tab, Boostbook asks your car's control units which values they have and makes a report: the car's model, engine and build date from its vehicle order, which control units answered and their versions, and the raw values they returned. It never has the whole VIN: for a BMW it has none, and for another make at most the VIN's first 11 characters (the maker, model, year and plant codes), never its serial number. The report goes nowhere unless you tap <strong>Email the Report</strong> and send the email yourself, from your own mail app, to apps@boostbook.com.au. Feedback and traces you send from the app go the same way: from your own mail app, only when you send them. We use them only to fix problems and add support for your car.</p>
 
 <h2>Looking up a VIN online</h2>
 <p>If you tap <strong>Look up online</strong> on a car's details, Boostbook sends that car's VIN to the US National Highway Traffic Safety Administration's public VIN decoder (vpic.nhtsa.dot.gov) and shows what it returns. Nothing else is sent, and it only happens when you tap the button. NHTSA's own privacy policy covers what it does with requests.</p>
